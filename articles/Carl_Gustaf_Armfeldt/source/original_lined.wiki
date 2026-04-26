@@ -1,0 +1,87 @@
+[-001-]{{Use dmy dates|date=February 2024}}{{Infobox military person
+[-002-]| name          = Carl Gustaf Armfeldt
+[-003-]| birth_date    = {{birth date|1666|11|9|df=y}}
+[-004-]| death_date    = {{death date and age|df=yes|1736|10|24|1666|11|9}}
+[-005-]| birth_place   = [[Swedish Ingria]]
+[-006-]| death_place   = [[Liljendal]], [[Uusimaa (historical province)|Nyland]], [[Kingdom of Sweden]] (now [[Finland]])
+[-007-]| image         = Carl Gustaf Armfeldt.jpg
+[-008-]| image_size    = 
+[-009-]| caption       = Portrait by [[David von Krafft]]
+[-010-]| nickname      = 
+[-011-]| allegiance    = [[Swedish Empire]]
+[-012-]| serviceyears  = 
+[-013-]| rank          = [[General (Sweden)|General]]
+[-014-]| commands      = [[Swedish Army]]
+[-015-]| battles       = 
+[-016-]{{tree list}}
+[-017-]* '''[[Great Northern War]]'''
+[-018-]** [[Battle of Systerbäck]]
+[-019-]** [[Battle of Koporye]]
+[-020-]** [[Battle of Helsinki (1713)|Battle of Helsinki]]
+[-021-]** [[Battle of Pälkäne]]
+[-022-]** [[Battle of Storkyro]]
+[-023-]** [[Siege of Fredriksten]]
+[-024-]{{tree list/end}}
+[-025-]| laterwork     = 
+[-026-]}}
+[-027-]'''Carl Gustaf Armfeldt'''{{efn|The surname Armfeldt is also found in the literature by the variant '''Armfelt'''.}} (9 November 1666 – 24 October 1736) was a Swedish officer, [[general]] and [[friherre]] (baron) who took part in the [[Great Northern War]].<ref name=":0">{{Cite web |title=Armfelt nr 213 |url=https://www.adelsvapen.com/genealogi/Armfelt_nr_213 |access-date=2025-07-22 |website=Adelsvapen-Wiki |language=sv}}</ref><ref name=":1">''Carl Gustav Armfelt and the Struggle for Finland during the Great Northern War'' (2021).
+[-028-]Eirik Hornborg.
+[-029-]Helion Company.
+[-030-]</ref>
+[+031+]
+[-032-]==Early life==
+[-033-]Carl Gustaf Armfeldt was born in [[Swedish Ingria]] to lieutenant colonel Gustaf Armfelt and  Anna Elisabet Brakel.
+[-034-]Like other members of his family, Armfelt devoted himself to war and at seventeen years' age joined Nylands kavalleri as a [[cadet]].
+[-035-]In 1685, he left this position and left for [[France]] where he joined prince [[Ferdinand of Fürstenberg (1626–1683)|Ferdinand of Fürstenberg]]'s regiment as a mere footsoldier.
+[-036-]He campaigned in France for twelve years and returned to Sweden as a captain.<ref name=":0" /><ref name=":1" />
+[+037+]
+[-038-]==Great Northern War==
+[-039-]Due to his military experience, he was employed in the Finnish army as a generaladjutant in 1701 and stayed with this army for most of the [[Great Northern War]].
+[-040-]He was named commander of the Finnish army in 1713.<ref name=":0" /><ref name=":1" />
+[+041+]
+[-042-]During the long war, he distinguished himself in several occasions, especially during the defense of [[Helsinki|Helsingfors]] in 1713, but met an overwhelming Russian force and was defeated at the [[battle of Storkyro]] in 1714.<ref name=":0" /><ref name=":1" />
+[+043+]
+[-044-]===1718 Norwegian Campaign===
+[-045-]In 1717, Armfeldt was promoted to lieutenant general and commanded the Swedish force which on the orders of [[Charles XII of Sweden]] was sent into [[Norway]] to take [[Trondheim (city)|Trondheim]].
+[-046-]Poorly equipped, Armfelt pulled out after the king fell at Fredriksten.<ref name=":0" /><ref name=":1" />
+[+047+]
+[-048-]The ensuing disaster that struck his army is known as the [[Carolean Death March]].
+[-049-]On [[New Year's Eve]] 1718, he arrived at Norwegian [[Tydalen]], with 80 kilometers to the closest Swedish village in [[Jämtland]].
+[-050-]When the troops had marched 10 kilometers from Tydalen, a severe [[blizzard]] struck from the northwest.
+[-051-]The bitter cold killed the [[guide]] on the very first day, and the army wandered blindly in the mountains ([[Sylan]] mountain range).
+[-052-]On the following nights, hundreds more perished.
+[-053-]Of the over 5,000 men who left Tydalen, only 2,100 were found alive on arrival at [[Duved, Sweden|Duved]].<ref name=":0" /><ref name=":1" />
+[+054+]
+[-055-]==Later life==
+[-056-]In 1719, Armfelt was named governor of [[Viborg and Nyslott County|Viborg county]] but never took office, as the county was under Russian control and was ceded to Russia after the [[treaty of Nystad]].
+[-057-]He was elevated to [[friherre]] on 5 July 1731 and named general of infantry in 1735.
+[-058-]According to the Pernå parish records (cited by Hornborg, 1952) he died at [[Liljendal]] in [[Uusimaa (historical province)|Nyland]] on 24 October 1736, and was interred at Isnäs on 3 December 1736.<ref name=":0" /><ref name=":1" />
+[+059+]
+[-060-]He was married in 1700 to Lovisa Aminoff (1685–1741), daughter of cavalry captain Johan Fredrik Aminoff.
+[-061-]Count [[Gustaf Mauritz Armfelt]] and baron [[August Philip Armfelt]] were his great grandsons.<ref name=":0" /><ref name=":1" />
+[+062+]
+[-063-]== Seel also ==
+[+064+]
+[-065-]* [[Armfelt|Armfelt family]]
+[+066+]
+[-067-]==References==
+[-068-]===Notes===
+[-069-]{{notelist}}
+[-070-]{{reflist}}
+[+071+]
+[-072-]===Bibliography===
+[-073-]*{{Cite book |title=Svenskt Biografiskt Lexikon |year=1920 |volume=II |location=Stockholm}}
+[-074-]*{{Cite book |last=Eirik Hornborg |title=Karolinen Armfelt och kampen om Finland under Stora nordiska kriget |year=1952}}
+[+075+]
+[+076+]
+[+077+]
+[-078-]{{DEFAULTSORT:Armfeldt, Carl Gustaf}}
+[-079-][[Category:1666 births]]
+[-080-][[Category:1736 deaths]]
+[-081-][[Category:Swedish Army generals]]
+[-082-][[Category:Caroleans]]
+[-083-][[Category:Swedish military personnel of the Nine Years' War]]
+[-084-][[Category:Swedish military personnel of the Great Northern War]]
+[-085-][[Category:Armfelt family|Carl Gustaf]]
+[-086-][[Category:People from Swedish Ingria]]
+[+087+]

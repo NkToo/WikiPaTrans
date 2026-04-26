@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wikipedia Draft"
+  short_description: "Line-aware article drafting and editing"
+  default_prompt: "Use $wikipedia-draft to draft this article into draft.wiki and edit.wiki."

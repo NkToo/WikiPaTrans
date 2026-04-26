@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WikiPaTrans Desk</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div class="page-glow"></div>
+  <main class="app-shell">
+    <section class="hero-card reveal">
+      <div class="hero-copy">
+        <p class="eyebrow">WikiPaTrans</p>
+        <h1>Translation Desk</h1>
+        <p class="hero-text">記事ごとの現在地を見ながら、人間が判断すべき地点だけを扱います。</p>
+      </div>
+      <form id="article-form" class="intake-card">
+        <label for="title-input">新規記事タイトル</label>
+        <div class="intake-row">
+          <input id="title-input" name="title" type="text" placeholder="例: Wynberg, Cape Town" autocomplete="off">
+          <button id="create-article-button" type="submit">開始</button>
+        </div>
+        <p class="microcopy">source freeze と glossary inventory 作成から始めます。</p>
+      </form>
+    </section>
+
+    <section id="job-banner" class="job-banner" hidden>
+      <div class="job-banner-main">
+        <span id="job-banner-state" class="job-banner-state">running</span>
+        <strong id="job-banner-title">処理中</strong>
+      </div>
+      <div id="job-banner-detail" class="job-banner-detail">しばらくお待ちください。</div>
+    </section>
+
+    <section class="workspace-grid">
+      <aside class="sidebar reveal">
+        <section class="panel article-panel">
+          <div class="panel-head compact">
+            <div>
+              <p class="eyebrow">Articles</p>
+              <h2>記事一覧</h2>
+            </div>
+            <button id="refresh-articles" class="ghost">更新</button>
+          </div>
+          <div id="article-list" class="article-list"></div>
+        </section>
+      </aside>
+
+      <section class="content-column">
+        <section class="panel focus-panel reveal">
+          <div class="focus-topline">
+            <div>
+              <p class="eyebrow">Current Article</p>
+              <h2 id="article-title">未選択</h2>
+            </div>
+            <div class="focus-actions">
+              <button id="toggle-sidebar" class="ghost">記事一覧</button>
+              <span id="article-status" class="status-chip">no article</span>
+            </div>
+          </div>
+
+          <div class="focus-grid">
+            <section class="next-card">
+              <p class="section-label">Next Step</p>
+              <h3 id="next-step-title">記事を選択してください</h3>
+              <p id="next-step-body" class="card-text">左の一覧から記事を選ぶと次アクションを表示します。</p>
+              <div class="next-actions">
+                <button id="primary-action" disabled>実行不可</button>
+                <button id="secondary-action" class="ghost" hidden></button>
+              </div>
+            </section>
+
+            <section class="progress-card">
+              <div class="progress-head">
+                <p class="section-label">Workflow</p>
+                <span id="progress-summary" class="progress-summary">0 / 5</span>
+              </div>
+              <ol id="stage-list" class="stage-list"></ol>
+            </section>
+          </div>
+
+          <section class="supporting-actions">
+            <div class="support-block">
+              <p class="section-label">Suggested Actions</p>
+              <div id="suggested-actions" class="action-row"></div>
+            </div>
+          </section>
+
+          <div id="metadata-strip" class="metadata-strip"></div>
+        </section>
+
+        <section id="artifacts-panel" class="panel artifacts-panel reveal">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Artifacts</p>
+              <h2>レビュー面</h2>
+              <p id="review-role-copy" class="microcopy">工程に応じた主作業面を表示します。</p>
+            </div>
+            <button id="reload-file" class="ghost">再読込</button>
+          </div>
+          <div id="review-mode-chip" class="mode-chip">no review</div>
+          <div id="file-meta" class="microcopy">記事を選択してください。</div>
+          <div class="review-grid">
+            <section id="reference-column" class="review-column reference-column">
+              <div class="review-head">
+                <div>
+                  <p class="section-label">Reference</p>
+                  <h3 id="reference-title">参照</h3>
+                </div>
+                <select id="reference-select"></select>
+              </div>
+              <div id="reference-viewer" class="viewer-pane">参照ファイルを表示します。</div>
+            </section>
+
+            <section id="editor-column" class="review-column editor-column">
+              <div class="review-head">
+                <div>
+                  <p class="section-label">Working Surface</p>
+                  <h3 id="editor-title">編集</h3>
+                </div>
+                <div class="editor-controls">
+                  <select id="file-select"></select>
+                  <button id="save-file">保存</button>
+                </div>
+              </div>
+              <textarea id="file-editor" spellcheck="false" placeholder="ここに編集対象ファイルを表示します。"></textarea>
+              <div id="file-rendered" class="viewer-pane" hidden>ここに確認対象ファイルを表示します。</div>
+            </section>
+
+            <section id="preview-column" class="review-column preview-column">
+              <div class="review-head">
+                <div>
+                  <p class="section-label">Preview</p>
+                  <h3 id="preview-title">確認</h3>
+                </div>
+                <select id="preview-select"></select>
+              </div>
+              <div id="preview-viewer" class="viewer-pane">確認用ファイルを表示します。</div>
+            </section>
+          </div>
+        </section>
+
+        <section class="panel jobs-panel reveal">
+          <div class="panel-head">
+            <div>
+              <p class="eyebrow">Execution</p>
+              <h2>ジョブログ</h2>
+            </div>
+            <button id="refresh-jobs" class="ghost">更新</button>
+          </div>
+          <div class="jobs-stack">
+            <div id="job-list" class="job-list"></div>
+            <pre id="job-log" class="job-log">ジョブを選択するとログが表示されます。</pre>
+          </div>
+        </section>
+      </section>
+    </section>
+  </main>
+
+  <template id="article-item-template">
+    <button class="article-item">
+      <span class="article-name"></span>
+      <span class="article-meta"></span>
+    </button>
+  </template>
+
+  <template id="job-item-template">
+    <button class="job-item">
+      <span class="job-name"></span>
+      <span class="job-meta"></span>
+    </button>
+  </template>
+
+  <script src="/app.js" defer></script>
+</body>
+</html>
+

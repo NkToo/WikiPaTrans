@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wikipedia Refine"
+  short_description: "Optional post-translation refinement phase"
+  default_prompt: "Use $wikipedia-refine to apply approved improvements after translation.wiki is finalized."

@@ -1,0 +1,61 @@
+[-001-]{{Infobox television
+[-002-]| image                = Allsang pa grensen.jpg
+[-003-]| image_size           = 200
+[-004-]| image_alt            = 
+[-005-]| caption              = 2018年6月の''アルサング・ポー・グレンセン''のステージ
+[-006-]| alt_name             = 
+[-007-]| genre                = 
+[-008-]| creator              = 
+[-009-]| based_on             = {{仮リンク|アルソング・ポー・スカンセン|en|Allsång på Skansen|redirect=1|label=アルソング・ポー・スカンセン}}
+[-010-]| developer            = 
+[-011-]| writer               = 
+[-012-]| director             = 
+[-013-]| creative_director    = 
+[-014-]| presenter            = {{仮リンク|カトリーネ・モホルト|en|Katrine Moholt|redirect=1|label=カトリーネ・モホルト}} (2007–2022)
+[-015-]{{仮リンク|トミー・スタイネ|no|Tommy Steine|label=トミー・スタイネ}} (2007–2009)
+[-016-]| starring             = 
+[-017-]| voices               = 
+[-018-]| narrated             = 
+[-019-]| theme_music_composer = 
+[-020-]| opentheme            = 
+[-021-]| endtheme             = 
+[-022-]| composer             = 
+[-023-]| country              = ノルウェー
+[-024-]| language             = ノルウェー語
+[-025-]| num_seasons          = 16
+[-026-]| num_episodes         = 
+[-027-]| list_episodes        = 
+[-028-]| executive_producer   = 
+[-029-]| producer             = 
+[-030-]| editor               = 
+[-031-]| location             = 
+[-032-]| cinematography       = 
+[-033-]| camera               = 
+[-034-]| runtime              = 
+[-035-]| company              = 
+[-036-]| channel              = [[TV 2 (Norway)|TV 2]]
+[-037-]| first_aired          = {{Start date|df=y|2007|06|29}}
+[-038-]| last_aired           = {{End date|df=y|2022|07|30}}
+[-039-]| related              = 
+[-040-]}}
+[-041-]'''''アルサング・ポー・グレンセン'''''（英語直訳: 「国境でいっしょに歌おう」）は、2007年から2022年まで毎夏[[TV2 (ノルウェー)|TV 2]]で放送されたノルウェーの音楽[[エンターテインメント]]番組である。
+[-042-]スウェーデンの番組''{{仮リンク|アルソング・ポー・スカンセン|en|Allsång på Skansen|redirect=1|label=アルソング・ポー・スカンセン}}''を原案とし、{{仮リンク|カトリーネ・モホルト|en|Katrine Moholt|redirect=1|label=カトリーネ・モホルト}}が司会を務め<ref name="rb">{{cite news|date=10 May 2008|title=Katrine Moholt|language=no|page=33|work={{仮リンク|ロメリケス・ブラド|en|Romerikes Blad|redirect=1|label=ロメリケス・ブラド}}}}</ref>、{{仮リンク|トミー・スタイネ|no|Tommy Steine|label=トミー・スタイネ}}が数シーズンにわたって共同司会を務めた<ref>{{Cite web |last=Jerijervi |first=Dag Robert |date=2016-07-15 |title=Steine-comeback ga ny «Allsang»-topp |url=https://kampanje.com/medier/2016/07/allsang-med-hoyeste-seertall-pa-fire-ar/ |access-date=2024-10-05 |website=kampanje.com |language=nb}}</ref>。番組は{{仮リンク|フレドリクステン要塞|en|Fredriksten Fortress|redirect=1|label=フレドリクステン要塞}}の[[ハルデン]]で収録された。
+[+043+]
+[-044-]2007年の初回シーズンの視聴者数は40万2,000人で、2008年シーズンは39万9,000人、2009年シーズンは38万5,000人であった<ref>{{Cite web |last=AS |first=TV 2 |date=2011-08-05 |title=Strålende seertall for "Allsang på grensen" |url=https://www.tv2.no/a/13122905/ |access-date=2021-10-19 |website=TV 2 |language=no}}</ref>。2012年シーズンの視聴者数は31万6,000人<ref>{{Cite web |last=Mørk-Tønnesen |first=Anne |date=2013-06-21 |title=Knallstart for Allsang på Grensen |url=https://www.ha-halden.no/nyheter/knallstart-for-allsang-pa-grensen/s/1-2906373-6722291 |access-date=2024-10-05 |website=Halden Arbeiderblad |language=no}}</ref>、2014年シーズンは33万6,000人であった<ref>{{Cite web |last=Jerijervi |first=Dag Robert |date=2014-08-15 |title=- Beste «Allsang» på tre år |url=https://kampanje.com/archive/medier/2014/08/--beste-allsang-pa-tre-ar/ |access-date=2024-10-05 |website=kampanje.com |language=nb}}</ref>。
+[+045+]
+[-046-]400人を超えるアーティストが''アルサング・ポー・グレンセン''に出演した。
+[-047-]{{仮リンク|D.D.E. (バンド)|en|D.D.E. (band)|redirect=1|label=D.D.E.}}は、この番組に最も多く出演したバンドであった<ref name=":0" />。
+[-048-]2022年1月、TV2は第16シーズンが番組最後のシーズンになると発表した<ref name=":0">{{cite web|url=https://www.tv2.no/a/14519669/|title=Slutt for Allsang på grensen|date=25 January 2022|website=tv2.no|language=Norwegian}}</ref>。
+[+049+]
+[-050-]==参考文献==
+[-051-]{{reflist}}
+[+052+]
+[-053-][[Category:2007 establishments in Norway]]
+[-054-][[Category:Norwegian music television series]]
+[-055-][[Category:TV 2 (Norway) original programming]]
+[-056-][[Category:Halden]]
+[-057-][[Category:2007 Norwegian television series debuts]]
+[-058-][[Category:2010s Norwegian television series]]
+[-059-][[Category:2020s Norwegian television series]]
+[-060-][[Category:2022 Norwegian television series endings]]
+[+061+]

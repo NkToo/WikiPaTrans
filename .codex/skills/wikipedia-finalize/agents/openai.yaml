@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wikipedia Finalize"
+  short_description: "Finalize translation and QA before output"
+  default_prompt: "Use $wikipedia-finalize to validate and finalize translation.wiki for this article."

@@ -1,0 +1,6 @@
+.git_copied_from_clone/
+.tmp_validation/
+_tmp_validation/
+README.current.local.md
+README.localcopy.md
+README.remoteconflict.bak

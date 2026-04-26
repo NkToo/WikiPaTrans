@@ -1,0 +1,4 @@
+interface:
+  display_name: "Wikipedia Glossary"
+  short_description: "Glossary extraction and title resolution"
+  default_prompt: "Use $wikipedia-glossary to resolve glossary link targets for this article."

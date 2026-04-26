@@ -1,0 +1,87 @@
+[-001-]{{Infobox military person
+[-002-]| name          = カール・グスタフ・アルムフェルト
+[-003-]| birth_date    = {{birth date|1666|11|9|df=y}}
+[-004-]| death_date    = {{death date and age|df=yes|1736|10|24|1666|11|9}}
+[-005-]| birth_place   = {{仮リンク|スウェーデン領イングリア|en|Swedish Ingria|redirect=1|label=スウェーデン領イングリア}}
+[-006-]| death_place   = [[リルイェンダール]]、[[ウーシマー]]、[[スウェーデン]]（現[[フィンランド]]）
+[-007-]| image         = Carl Gustaf Armfeldt.jpg
+[-008-]| image_size    = 
+[-009-]| caption       = [[ダーフィト・クラフト]]による肖像
+[-010-]| nickname      = 
+[-011-]| allegiance    = [[バルト帝国]]
+[-012-]| serviceyears  = 
+[-013-]| rank          = [[大将]]
+[-014-]| commands      = [[スウェーデン陸軍]]
+[-015-]| battles       = 
+[-016-]{{tree list}}
+[-017-]* '''[[大北方戦争]]'''
+[-018-]** {{仮リンク|システルベックの戦い|en|Battle of Systerbäck|redirect=1|label=システルベックの戦い}}
+[-019-]** {{仮リンク|コポリエの戦い|en|Battle of Koporye|redirect=1|label=コポリエの戦い}}
+[-020-]** {{仮リンク|ヘルシンキの戦い (1713年)|en|Battle of Helsinki (1713)|redirect=1|label=ヘルシンキの戦い}}
+[-021-]** {{仮リンク|パルカネの戦い|en|Battle of Pälkäne|redirect=1|label=パルカネの戦い}}
+[-022-]** {{仮リンク|ナプエの戦い|en|Battle of Napue|redirect=1|label=ストルキュロの戦い}}
+[-023-]** {{仮リンク|フレドリクステン包囲戦|en|Siege of Fredriksten|redirect=1|label=フレドリクステン包囲戦}}
+[-024-]{{tree list/end}}
+[-025-]| laterwork     = 
+[-026-]}}
+[-027-]'''カール・グスタフ・アルムフェルト'''{{efn|Armfeldt という姓は、文献によっては '''Armfelt''' という異綴りでも見られる。}}（1666年11月9日 - 1736年10月24日）は、[[大北方戦争]]に従軍したスウェーデンの軍人、[[大将]]、および[[男爵]]である<ref name=":0">{{Cite web |title=Armfelt nr 213 |url=https://www.adelsvapen.com/genealogi/Armfelt_nr_213 |access-date=2025-07-22 |website=Adelsvapen-Wiki |language=sv}}</ref><ref name=":1">''Carl Gustav Armfelt and the Struggle for Finland during the Great Northern War'' (2021).
+[-028-]Eirik Hornborg.
+[-029-]Helion Company.
+[-030-]</ref>
+[+031+]
+[-032-]==生涯初期==
+[-033-]カール・グスタフ・アルムフェルトは、{{仮リンク|スウェーデン領イングリア|en|Swedish Ingria|redirect=1|label=スウェーデン領イングリア}}で、グスタフ・アルムフェルト中佐とアンナ・エリサベト・ブラーケルの子として生まれた。
+[-034-]アルムフェルトは一族の他の成員と同様に軍事に身を投じ、17歳でニーランド騎兵連隊に[[士官候補生]]として加わった。
+[-035-]1685年にこの職を辞して[[フランス]]へ渡り、[[フェルディナント・フォン・フュルステンベルク]]公の連隊に一介の歩兵として入隊した。
+[-036-]彼はフランスで12年間従軍し、スウェーデンへ大尉として帰国した<ref name=":0" /><ref name=":1" />。
+[+037+]
+[-038-]==大北方戦争==
+[-039-]その軍歴を買われ、1701年にフィンランド軍の副官長として採用され、その後の[[大北方戦争]]の大半をこの軍とともに過ごした。
+[-040-]1713年にはフィンランド軍司令官に任命された<ref name=":0" /><ref name=":1" />。
+[+041+]
+[-042-]長期にわたる戦争の中で、彼はいくつもの場面で武勲を立て、とりわけ1713年の[[ヘルシンキ]]防衛で名を挙げたが、圧倒的なロシア軍に直面し、1714年の{{仮リンク|ナプエの戦い|en|Battle of Napue|redirect=1|label=ストルキュロの戦い}}で敗れた<ref name=":0" /><ref name=":1" />。
+[+043+]
+[-044-]===1718年のノルウェー遠征===
+[-045-]1717年、アルムフェルトは中将に昇進し、[[カール12世 (スウェーデン王)]]の命を受けて[[ノルウェー]]へ派遣され、[[トロンハイム]]の攻略を目指したスウェーデン軍を指揮した。
+[-046-]装備は不十分で、アルムフェルトは王がフレドリクステンで倒れた後に撤退した<ref name=":0" /><ref name=":1" />。
+[+047+]
+[-048-]この撤退後に彼の軍を襲った惨事は、{{仮リンク|カロリーネル死の行進|en|Carolean Death March|redirect=1|label=カロリーネル死の行進}}として知られている。
+[-049-]1718年の[[大晦日]]、彼はノルウェーの{{仮リンク|ティーダレン|en|Tydalen|redirect=1|label=ティーダレン}}に到着したが、最寄りのスウェーデンの村がある[[イェムトランド地方]]までは80キロメートルあった。
+[-050-]部隊がティーダレンを出て10キロメートル進んだところで、北西から激しい[[ブリザード]]が襲った。
+[-051-]厳寒のため、最初の日に[[案内人]]が死亡し、軍は{{仮リンク|シーラン山地|en|Sylan|redirect=1|label=シーラン山地}}で道を失ってさまよった。
+[-052-]その後の夜にもさらに数百人が命を落とした。
+[-053-]ティーダレンを出発した5,000人超のうち、{{仮リンク|デューヴェド|en|Duved, Sweden|redirect=1|label=デューヴェド}}への到着時に生存が確認されたのは2,100人にすぎなかった<ref name=":0" /><ref name=":1" />。
+[+054+]
+[-055-]==晩年==
+[-056-]1719年、アルムフェルトは[[ヴィボリ・ニュースロット県]]知事に任命されたが、同県はロシアの支配下にあり、[[ニスタット条約]]後にロシアへ割譲されたため、実際に就任することはなかった。
+[-057-]1731年7月5日に[[男爵]]に叙され、1735年には歩兵大将に任命された。
+[-058-]ホルンボリ（1952年）が引用するペルナ教区の記録によれば、彼は1736年10月24日に[[リルイェンダール]]の[[ウーシマー]]で死去し、1736年12月3日にイスネスに埋葬された<ref name=":0" /><ref name=":1" />。
+[+059+]
+[-060-]彼は1700年に、ヨハン・フレドリク・アミノフ騎兵大尉の娘ロヴィサ・アミノフ（1685年 - 1741年）と結婚した。
+[-061-]伯爵[[グスタフ・マウリッツ・アルムフェルト]]と男爵{{仮リンク|アウグスト・フィリップ・アルムフェルト|en|August Philip Armfelt|redirect=1|label=アウグスト・フィリップ・アルムフェルト}}は曾孫にあたる<ref name=":0" /><ref name=":1" />。
+[+062+]
+[-063-]==関連項目==
+[+064+]
+[-065-]* {{仮リンク|アルムフェルト家|en|Armfelt|redirect=1|label=アルムフェルト家}}
+[+066+]
+[-067-]==参考文献==
+[-068-]===注釈===
+[-069-]{{notelist}}
+[-070-]{{reflist}}
+[+071+]
+[-072-]===文献===
+[-073-]* {{Cite book |title=Svenskt Biografiskt Lexikon |year=1920 |volume=II |location=Stockholm}}
+[-074-]* {{Cite book |last=Eirik Hornborg |title=Karolinen Armfelt och kampen om Finland under Stora nordiska kriget |year=1952}}
+[+075+]
+[+076+]
+[+077+]
+[-078-]{{DEFAULTSORT:あむすふぇると かある くすたふ}}
+[-079-][[Category:1666年生]]
+[-080-][[Category:1736年没]]
+[-081-][[Category:Swedish Army generals]]
+[-082-][[Category:Caroleans]]
+[-083-][[Category:Swedish military personnel of the Nine Years' War]]
+[-084-][[Category:Swedish military personnel of the Great Northern War]]
+[-085-][[Category:Armfelt family|Carl Gustaf]]
+[-086-][[Category:People from Swedish Ingria]]
+[+087+]
